@@ -2,9 +2,13 @@ import { useState } from 'react'
 import './App.css'
 
 function Title() {
-return <h1>
+return (
+<div className="title">
+<h1>
 Lucas Paprocki 
 </h1>
+</div>
+)
 }
 
 
