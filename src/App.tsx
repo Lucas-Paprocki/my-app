@@ -5,7 +5,7 @@ function Title() {
 return (
 <div className="title">
 <h1>
-Lucas Paprocki 
+Lucas Paprocki  
 </h1>
 </div>
 )
