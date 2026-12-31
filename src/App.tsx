@@ -1,18 +1,35 @@
 import { useState } from 'react'
 import './App.css'
 
+function Disc() {
+return (
+<div className="disc">
+<h1>
+IST Undergradute
+<br />
+UW - Milwaukee 
+</h1>
+</div>
+)
+}
+
 function Title() {
 return (
 <div className="title">
-<h1>
+<h2>
 Lucas Paprocki  
-</h1>
+</h2>
 </div>
 )
 }
 
 
 function App() {
-return <Title/>
+return ( 
+<>	
+<Disc/>
+<Title/>
+</>
+)
 }
 export default App

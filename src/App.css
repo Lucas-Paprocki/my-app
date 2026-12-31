@@ -1,6 +1,15 @@
-.title h1 {
+.title h2 {
   font-family: "JetBrains Mono", monospace;
   font-weight: 200;
   text-align: left;
   font-size: 48px;
+}
+
+
+.disc h1 {
+  font-family: "JetBrains Mono", monospace;
+  font-weight: 200;
+  text-align: left;
+  font-size: 24px;
+  line-height: 1.2;
 }
