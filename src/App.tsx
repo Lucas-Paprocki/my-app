@@ -25,9 +25,16 @@ function Link() {
 return (
 <div className="link">
 <h2>
-<a href="https://example.com">Link text goes here</a>
-<a href="https://example.com">Link text goes here</a>
-<a href="https://example.com">Link text goes here</a>
+<a href="https://www.instagram.com/lucaspaprcki/">Instagram</a>
+</h2>
+<h2>
+<a href="www.linkedin.com/in/lucas-paprocki-01a773278">LinkedIn</a>
+</h2>
+<h2>
+<a href="https://github.com/Lucas-Paprocki">GitHub</a>
+</h2>
+<h2>
+<a href="mailto:lucaspaprocki13519@gmail.com">Email</a>
 </h2>
 </div>
 )
@@ -44,10 +51,6 @@ return (
 </div>
 )
 }
-
-
-
-
 
 function Abt() {
 return (
