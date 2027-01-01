@@ -21,6 +21,34 @@ IST Undergradute | UW - Milwaukee
 )
 }
 
+function Link() {
+return (
+<div className="link">
+<h2>
+<a href="https://example.com">Link text goes here</a>
+<a href="https://example.com">Link text goes here</a>
+<a href="https://example.com">Link text goes here</a>
+</h2>
+</div>
+)
+}
+
+
+function Sub() {
+return ( 
+<div className="sub">	
+<>
+<Disc/>
+<Link/>
+</>
+</div>
+)
+}
+
+
+
+
+
 function Abt() {
 return (
 <div className="abt">
@@ -37,7 +65,7 @@ function App() {
 return ( 
 <>
 <Title/>
-<Disc/>
+<Sub/>
 <Abt/>
 </>
 )
